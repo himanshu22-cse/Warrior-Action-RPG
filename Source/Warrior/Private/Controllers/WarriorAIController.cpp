@@ -21,7 +21,6 @@ AWarriorAIController::AWarriorAIController(const FObjectInitializer& ObjectIniti
 		AISenseConfig_Sight->LoseSightRadius = 0.f; // Enemies will never lose sight radius of our player.
 		AISenseConfig_Sight->PeripheralVisionAngleDegrees = 360.f; // determines vision angle of our enemy,if we making stealth game then we might decrease this value lower than 180
 
-
 		EnemyPerceptionComponent = CreateDefaultSubobject<UAIPerceptionComponent>("EnemyPerceptionComponent");
 		EnemyPerceptionComponent->ConfigureSense(*AISenseConfig_Sight);
 		EnemyPerceptionComponent->SetDominantSense(UAISenseConfig_Sight::StaticClass());
@@ -78,7 +77,7 @@ void AWarriorAIController::BeginPlay()
 /*
   "SetAvoidanceGroup()" ->how AI characters interact with each other in terms of avoidance.
   *This is particularly useful when you want to group certain AI characters together
-  *Allowing them to avoid each other while ignoring other groups.
+  *Allowing them to avoid each other while ignoring other groups.	
 */
 		CrowdComp->SetAvoidanceGroup(1);
 
